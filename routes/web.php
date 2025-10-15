@@ -25,6 +25,7 @@ Route::middleware(['auth', 'role:admin'])->group(function () {
     Route::get('/product/{id}/edit', [ProductController::class, 'edit'])->name('product-edit');
     Route::put('/product/{id}/update', [ProductController::class, 'update'])->name('product-update');
     Route::delete('/product/{id}/delete', [ProductController::class, 'destroy'])->name('product-delete');
+    Route::delete('/user/{id}/delete', [ProductController::class, 'destroy'])->name('product-delete');
 });
 
 require __DIR__ . '/auth.php';
